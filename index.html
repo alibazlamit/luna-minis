@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minis screen options</title>
+<meta name="claude:search" content="Design proposal for the Minis screen of a kids app, empty evening state. Shows the current phone screen next to three sketched options for the + Mini button area, with a recommendation. Mock-up comparison drawn on a real phone screenshot.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f7f4,#0b1a12);--ink:light-dark(#0b2416,#e8f5ec);--card:light-dark(#fff,#123222);--acc:#12c46e;--band:#036638}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:28px 16px}
+main,header>div{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 8px}
+header p{margin:0;color:#bff0d3;max-width:70ch}
+main{padding:20px 16px 48px}
+.pic{overflow-x:auto}.pic img{display:block;width:100%;min-width:720px;border-radius:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:18px}
+.o{background:var(--card);border-radius:16px;padding:16px}
+.o h2{font-size:20px;margin:0 0 6px}.o p{margin:0}
+.rec{outline:3px solid var(--acc)}
+.tag{display:inline-block;background:var(--acc);color:#fff;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;margin-bottom:6px}
+small{display:block;margin-top:16px;opacity:.75}
+</style></head><body>
+<header><div><h1>Minis screen: two buttons side by side</h1>
+<p>Two buttons next to each other under the title, the sky stays open, planned Minis as plain rows below. 1 = nothing planned, 2 = Minis planned. Sketches only, no code changed.</p></div></header>
+<main>
+<div class="pic"><img src="sketch.png" alt="Current Minis screen and three sketched options A, B and C"></div>
+<div class="grid">
+<div class="o"><h2>0 · Today</h2><p>Two stacked bars cover the top of the sky.</p></div>
+<div class="o rec"><span class="tag">Recommended</span><h2>A · Big + Mini, chest beside</h2><p>A wide green "+ Mini" and the chest as a small icon next to it. The main action is clearly first, the surprise is a playful extra.</p></div>
+<div class="o"><h2>B · Two equal buttons</h2><p>"+ Mini" filled green and "Überrasch mich" as an outlined button of the same size. Both read as text, the surprise gets more weight.</p></div>
+</div>
+</main></body></html>
